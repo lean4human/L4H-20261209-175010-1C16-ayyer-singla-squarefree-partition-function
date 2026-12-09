@@ -9,5 +9,34 @@
   "harness_revision": "7c4d354f939d2feac97eac7fb0ee0a1ef09fe091",
   "repository": "lean4human/L4H-20261209-175010-1C16-ayyer-singla-squarefree-partition-function",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $K$ be the set of prime divisors of $m$. For $S\\subseteq K$, put\n$$\nm_S=\\prod_{p\\in S}p,\\qquad u_S=\\prod_{p\\in S}(p-1),\\qquad\nL_S(X)=m_S-u_S+u_S X,\\qquad g_S=\\gcd(m_S,u_S).\n$$\nAyyer and Singla observed that the partition function, their term for the least common denominator of the stationary probabilities, seems to be $\\prod_{\\varnothing\\ne S\\subseteq K}L_S(X)$. The product includes $S=K$ when $K$ is nonempty.\n\nDetermine the least common denominator under the rational and integer coefficient conventions. Show that the monic least common denominator over $\\mathbb Q[X]$ is\n$$\nD_{\\mathbb Q}(X)=\\prod_{\\varnothing\\ne S\\subseteq K}\\frac{L_S(X)}{u_S}\n$$\nand that the positive-leading least common denominator over $\\mathbb Z[X]$ is\n$$\nD_{\\mathbb Z}(X)=g_K\\prod_{\\varnothing\\ne S\\subseteq K}\\frac{L_S(X)}{g_S}.\n$$\nFor $A=\\mathbb Q$ or $\\mathbb Z$, this means that $D_A$ clears the stationary probabilities over $A$ and divides every other polynomial in $A[X]$ that clears them. In particular, the printed product gives the rational least common denominator up to a nonzero rational factor. For $m=1$, both products are empty and both denominators are $1$.",
+          "title": "Ayyer–Singla’s partition function formula for squarefree moduli",
+          "value": "The formulas identify all the linear factors that survive reduction and the integer content needed to clear the probabilities. They give a precise interpretation of the empirical product under each coefficient convention."
+        },
+        "zh": {
+          "statement": "记 $K$ 为 $m$ 的素因子集合。对 $S\\subseteq K$，令\n$$\nm_S=\\prod_{p\\in S}p,\\qquad u_S=\\prod_{p\\in S}(p-1),\\qquad\nL_S(X)=m_S-u_S+u_S X,\\qquad g_S=\\gcd(m_S,u_S).\n$$\nAyyer 与 Singla 把平稳概率的最小公分母称为配分函数，并观察到它似乎等于 $\\prod_{\\varnothing\\ne S\\subseteq K}L_S(X)$。当 $K$ 非空时，乘积包括 $S=K$。\n\n分别确定有理系数和整数系数下的最小公分母。证明 $\\mathbb Q[X]$ 中的首一最小公分母为\n$$\nD_{\\mathbb Q}(X)=\\prod_{\\varnothing\\ne S\\subseteq K}\\frac{L_S(X)}{u_S}\n$$\n且 $\\mathbb Z[X]$ 中首项系数为正的最小公分母为\n$$\nD_{\\mathbb Z}(X)=g_K\\prod_{\\varnothing\\ne S\\subseteq K}\\frac{L_S(X)}{g_S}.\n$$\n对 $A=\\mathbb Q$ 或 $\\mathbb Z$，即证明 $D_A$ 能在 $A$ 上清除平稳概率的分母，并且整除 $A[X]$ 中每一个能清除这些分母的多项式。特别地，原文乘积与有理系数最小公分母相差一个非零有理常数因子。$m=1$ 时两个乘积均为空，两种分母均为 $1$。",
+          "title": "Ayyer–Singla 的平方自由模数配分函数公式",
+          "value": "这些公式确定了约分后保留的全部一次因式，以及在整数系数下清分母所需的内容因子，并明确了原文经验乘积在两种系数约定下的含义。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Arvind Ayyer",
+          "Pooja Singla"
+        ],
+        "locator": "§7, p. 23 (PDF p. 23), first full paragraph, the squarefree empirical observation and its unnumbered product display.",
+        "path": "README.md",
+        "prior_credit": "Ayyer and Singla give the stationary recursion in Corollary 2.5 and the finite chain ring formulas in Theorem 5.8. They present the full squarefree product as an empirical observation. TrureTuring proves the sharp rational and integral formulas at the fixed revision. At m = 30 the printed product is four times the positive-leading integral generator.",
+        "revision": "ab353d1ff563afc632738e847494b09fd3c2c51c",
+        "sha256": "59c0ec3a4bcdc097e3e40d450f4aaab96a82147ed3d4a8693b609b250b56eba3"
+      },
+      "state": "preparing",
+      "target_digest": "1f62ec72a0d08d64684be9b8ac002648120d89e7fc28859e1ac25500161f16f9"
+    }
+  }
 }
